@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cake Cutting</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    background:#ffb6d9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    font-family:Arial,sans-serif;
+    overflow:hidden;
+}
+
+.box{
+    width:90%;
+    padding:20px;
+}
+
+h1{
+    font-family:cursive;
+    color:#8b004f;
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.candle{
+    font-size:45px;
+}
+
+.cake{
+    font-size:90px;
+    animation:shake 1s infinite;
+    margin:10px;
+}
+
+p{
+    color:white;
+    font-size:18px;
+    line-height:1.6;
+    margin-top:20px;
+}
+
+button{
+    margin-top:25px;
+    padding:14px 35px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    color:#8b004f;
+    font-size:18px;
+    cursor:pointer;
+}
+
+
+@keyframes shake{
+
+0%{
+transform:rotate(0deg);
+}
+
+25%{
+transform:rotate(5deg);
+}
+
+50%{
+transform:rotate(-5deg);
+}
+
+100%{
+transform:rotate(0deg);
+}
+
+}
+
+
+.balloon{
+    position:absolute;
+    font-size:40px;
+    bottom:-60px;
+    animation:fly 5s linear infinite;
+}
+
+
+@keyframes fly{
+
+from{
+bottom:-60px;
+}
+
+to{
+bottom:110%;
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="balloon" style="left:10%;">🎈</div>
+<div class="balloon" style="left:45%;animation-delay:1s;">🎈</div>
+<div class="balloon" style="left:80%;animation-delay:2s;">🎈</div>
+
+
+<div class="box">
+
+<h1>
+Let's Cut The Cake 🎂
+</h1>
+
+
+<div class="candle">
+🕯️
+</div>
+
+
+<div class="cake">
+🎂
+</div>
+
+
+<p>
+Happy Birthday meri fizzuuuuu 💗<br>
+Ab cake cutting ka time hai ✨
+</p>
+
+
+<button onclick="cutCake()">
+Cake Cut 🎉
+</button>
+
+
+</div>
+
+
+<script>
+
+function cutCake(){
+
+window.location.href="page3.html";
+
+}
+
+</script>
+
+
+</body>
+
+</html><!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+
+</html>
